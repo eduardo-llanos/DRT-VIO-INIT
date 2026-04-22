@@ -1,0 +1,44 @@
+# Prerequisites (dependency files)
+build/
+app/
+
+# CMake / build artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+**/CMakeFiles/
+
+# Binaries / objects / libraries
+*.o
+*.so
+*.a
+*.exe
+*.out
+run_euroc
+lib*.so
+
+# IDE / editor
+.vscode/
+.idea/
+*.sln
+*.user
+*.userprefs
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / runtime outputs / results
+*.log
+/result/
+
+# Third-party build dirs
+thirdparty/**/build/
+thirdparty/**/CMakeFiles/
+
+# Python
+__pycache__/
+*.pyc
+
